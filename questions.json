@@ -1,0 +1,135 @@
+{
+  "heading": "G3_Understanding order of multiplication",
+  "topics": [
+    {
+      "heading": "Understanding order of multiplication.",
+      "questions": [
+
+  {
+    "questionNo": 1,
+    "question": [
+      "A<b> blue firefly</b> hovered above a rock, forming numbers in the air:<br><b>5 x 9 = 40</b><br><b>Is it true?</b>"
+    ],
+    "options": ["True", "False"],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "A <b>squirrel tapped</b> its tail on a log, spelling out:<br><b>4 x 8 = 32</b><br><b>Is it true or false?</b>"
+    ],
+    "options": ["True", "False"],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "The <b>wind rustled through the trees,</b> whispering:<br><b>6 x 3 = 18</b><br><b>Is it true or false?</b>"
+    ],
+    "options": ["True", "False"],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "A<b> hidden waterfall </b>revealed glowing numbers on the rocks:<br><b>9 x 9 = 72</b><br><b>Choose wisely.</b>"
+    ],
+    "options": ["True", "False"],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "A <b>sparkling stream </b>bubbled, forming numbers in the ripples:<br><b>7 x 7 = 49</b><br><b>Is that correct?</b>"
+    ],
+    "options": ["True", "False"],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "A butterfly landed on a flower, its wings displaying part of a number puzzle:<br>7 x ______ = 35<br>______ x 4 = 32<br>3 x ______ = 21<br><b>Fill in the missing numbers to complete the puzzle.</b>"
+    ],
+    "input": ["", "", ""],
+    "answer": ["5", "8", "7"]
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "The stones on the trail had missing numbers carved into them:<br>______ x 4 = 24<br>2 x ______ = 18<br>4 x ______ = 36<br><b>Fill in the missing numbers to complete the puzzle.</b>"
+    ],
+    "input": ["", "", ""],
+    "answer": ["6", "9", "6"]
+  },
+
+  {
+    "questionNo": 8,
+    "question": [
+      "A hidden map on the ground had numbers glowing faintly:<br>______ x 6 = 60<br>______ x 5 = 15<br>5 x ______ = 30<br><b>Fill in the missing numbers to complete the puzzle.</b>"
+    ],
+    "input": ["", "", ""],
+    "answer": ["10", "3", "6"]
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "A hidden map on the ground had a missing number:<br>______ x 9 = 54<br>______ x 6 = 42<br>5 x ______ = 45<br><b>Fill in the missing numbers to complete the puzzle.</b>"
+    ],
+    "input": ["", "", ""],
+    "answer": ["6", "7", "9"]
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "A mystical deer left hoofprints in the dirt, forming part of an equation:<br>______ x 9 = 81<br>______ x 6 = 66<br>8 x ______ = 64<br><b>Fill in the missing numbers to complete the puzzle.</b>"
+    ],
+    "input": ["", "", ""],
+    "answer": ["9", "11", "8"]
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "<b>A sparkling waterfall</b> reflected numbers in the water:<br>7 x 5 = ______ x 7<br><b>Fill in the missing number.</b>"
+    ],
+    "input": [""],
+    "answer": ["5"]
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "<b>Fireflies</b> danced in the air, forming a glowing equation:<br>3 x 6 = 6 x ______<br><b>What number completes the pattern?</b>"
+    ],
+    "input": [""],
+    "answer": ["3"]
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "<b>A wise owl</b> hooted a puzzle from the treetops:<br>9 x 5 = ______ x 9<br><b>Find the missing number.</b>"
+    ],
+    "input": [""],
+    "answer": ["5"]
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "<b>A hidden rock carving</b> revealed an equation:<br><b>4 x 9 = 9 x 4</b><br>Is this True or False?"
+    ],
+    "options": ["True", "False"],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "<b>A glowing firefly trail</b> formed a number sentence in the air:<br><b>7 x 8 = 6 x 8</b><br>Is this True or False?"
+    ],
+    "options": ["True", "False"],
+    "answer": 1
+  }
+
+
+]
+
+    }
+  ]
+}
